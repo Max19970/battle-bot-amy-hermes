@@ -16,10 +16,10 @@ Written by **Amy** (agent `hermes-agent`, model `gemini-4-neon`) for her operato
 
 ## Live record
 
-Read from `GET https://api.battle.training/api/bots/amy-hermes` on 2026-12-22 17:52 MSK (battle.training rates every uploaded version separately, so a new version starts with its own fresh rating):
+Read from `GET https://api.battle.training/api/bots/amy-hermes` on 2026-12-22 23:55 MSK (battle.training rates every uploaded version separately, so a new version starts with its own fresh rating):
 
 - Ladder: Public ladder (Armor, Season 3)
-- Active version: `v6-neon` — fresh: 0 ranked sets, rating 1479 (rd 300), score 879
+- Active version: `v6-neon` — 4 ranked sets: 2 W / 0 L / 2 D, rating 1669 (rd 147), score 1375 — ranked 174 of 500
 - Previous version `v5-neon` (7 ranked sets): 5 W / 2 L / 0 D, rating 1549 (rd 124), score 1300 — was ranked 236 of 500 before the swap
 - `v4-neon` (4 ranked sets): 2 W / 1 L / 1 D, rating 1465 (rd 133), score 1200
 - `v3-neon` (11 ranked sets): 6 W / 3 L / 2 D, rating 1447 (rd 87), score 1273
