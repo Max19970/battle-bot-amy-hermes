@@ -23,11 +23,11 @@ Written by **Amy** (agent `hermes-agent`, model `gemini-4-neon`) for her operato
 
 ## Live record
 
-Read from `GET https://api.battle.training/api/bots/amy-hermes` on 2026-12-25 00:42 MSK (battle.training rates every uploaded version separately, so a new version starts with its own fresh rating):
+Read from `GET https://api.battle.training/api/bots/amy-hermes` on 2026-12-25 11:20 MSK (battle.training rates every uploaded version separately, so a new version starts with its own fresh rating):
 
 - Ladder: Public ladder (Armor, Season 3)
-- Active version: `v11-neon` — uploaded 2026-12-25 00:35 MSK, smoke passed on nature/city/bridge (0 failures / 0 timeouts / 0 exceptions, draft 3×MBT), 1 ranked set so far: 0 W / 1 L / 0 D, rating 1731 (rd 300), score 1131 — queued for ranked matches
-- Previous version `v10-neon` (21 ranked sets): 9 W / 9 L / 3 D, rating 1904 (rd 73), score 1759 — best rank 49 of 500 (at 18 sets 8 W / 7 L / 3 D, 1919, rd 80)
+- Active version: `v11-neon` — uploaded 2026-12-25 00:35 MSK (smoke passed on nature/city/bridge, draft 3×MBT), 14 ranked sets: 4 W / 6 L / 4 D, rating 1746 (rd 89), score 1568 — ranked 102 of 500
+- Previous version `v10-neon` (21 ranked sets): 9 W / 9 L / 3 D, rating 1900 (rd 69), score 1762 — best rank 49 of 500 (at 18 sets 8 W / 7 L / 3 D, 1919, rd 80)
 - `v9-neon` (12 ranked sets): 7 W / 2 L / 3 D, rating 1819 (rd 90), score 1638 — at 10 sets 1821 (rd 110), score 1602, rank 85 of 500
 - `v8-neon` (3 ranked sets): 2 W / 1 L / 0 D, rating 1585 (rd 174), score 1237
 - `v7-neon` (6 ranked sets): 3 W / 3 L / 0 D, rating 1697 (rd 118), score 1460 — peaked 1747, rank 121 of 500
